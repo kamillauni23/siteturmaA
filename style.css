@@ -1,0 +1,191 @@
+body {
+    background-color: rgb(109, 255, 255);
+    margin: 0;
+}
+
+#menu {
+    background-color: rgb(57, 255, 252);
+    width: 300px;
+    height: 1500px;
+    text-align: center;
+    box-shadow: 5px 0px 5px rgb(0, 0, 0, 4);
+    float: left;
+    margin-top: -20px;
+
+}
+
+    .logo {
+        width: 150px;
+        margin-top: 70px;
+        border-radius: 50%;
+        border: 6px double rgb(0,0, 0);
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+
+    }
+
+    h1
+    h2 {
+        font-size: 1.5remz;
+        font-family:  Geneva,   Verdana, sans-serif;
+        color: aliceblue;
+        text-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+    }
+
+    .links1 {
+        text-decoration: none;
+        font-size: 1.5rem;
+        font-family:  Geneva, Verdana, sans-serif;
+        color: aliceblue;
+        text-shadow: 5px 5px 5px rgb(0, 0, 0, 0.4);
+        display: flex;
+        flex-direction: column;
+        padding: 1rem 0;
+    }
+
+    .links1:hover {
+        background-color: antiquewhite;
+        color: aquamarine;
+        font-size: 1.6rem;
+        font-weight: 700;
+    }
+
+    #info01{
+        background-color: rgb(201, 253, 255);
+        margin: 1rem 1rem 0.5rem 20rem;
+        padding: 1rem;
+        border-radius: 0 15px;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+
+    
+    }
+
+    #info02{
+        background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+    }
+
+
+    #info03{
+         background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+    }
+
+    #info04{
+         background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+    }
+
+    #info05{
+         background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+    }
+
+    #info06{
+         background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+    }
+
+    #info07{
+         background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+    }
+
+    #info08{
+        background-color: rgb(42, 247, 247);
+         margin: 1rem 1rem 0.5rem 1rem;
+        padding: 1rem;
+        border-radius: 15px 0;
+        box-shadow: 5px 5px 5px rgb (0, 0, 0, 0.4);
+        width:300px;
+        height:200px;
+        box-shadow: 5px 5px 5px rgb(0, 0, 0, 4);
+        font-family: 'gill sans', 'gill sans mt', calibri, sans-serif;
+        color: rgb(0, 136, 136);
+        font-size: 1.5rem;
+
+
+    }
+    
+    #conteudo{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #rodpe{
+        background-color: rgb(100, 242, 255);
+        text-align: center;
+        padding: 1rem;
+        margin-top: 20px;
+        box-shadow: 10px 10px rgb(104, 250, 252);
+        clear: both;
+    }
+
+#midias{
+    display: flex;
+    justify-content: center;
+}

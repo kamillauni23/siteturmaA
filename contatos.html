@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_contato.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+    <title>Contatos</title>
+
+</head>
+
+<body>
+
+    <header id="menu">
+        <img class="logo" src="imagens/pingo.png" alt="50">
+
+        <h1>PORTFÓLIO E CURRÍCULO</h1>
+
+        <h2>Kamilla Vitória Alves Queiroz</h2>
+
+        <nav>
+            <a class="links1" href="index.html"> Currículo</a>
+            <a class="links1" href="portfólio.html"> Portfólio</a>
+            <a class="links1" href="contatos.html"> Contatos</a>
+        </nav>
+
+    </header>
+
+    
+    <div id="info01">
+        <p> Informações pessoais: </p>
+        <ul>
+
+            <li>Endereço: Rua Manuel Duarte Ferro, 878a</li>
+            <li>Cidade: São paulo</li>
+            <li>Telefone: 11 97733-8991</li>
+            <li>E-mail: kmillavitoriaalves@gmail</li>
+        </ul>
+    </div>
+    <main>
+<form action="action" milto:fulano@gmail.com method="post" enctype="text/plain">
+
+<fieldset>
+<legend> identificação do usuário </legend>
+<p>
+    <label for="Nome:">   Nome: </label>
+
+    <input type="text" name="Nome" id="cnome" size="50" maxlength="45" placeholder="Digite seu nome completo" required autocomplete="on" autofocus>
+
+</p>
+<label for="Senha:"> Senha: </label>
+<input type="password" name="senha" id="csenha" size="10" max="8" placeholder="8 digitos">
+
+<p>
+    <label for="E-mail:"> E-mail: </label>
+<input type="email" id="cemail" size="30" max="30" placeholder="Digite aqui seu E-mail"> 
+<fieldset>
+<legend> Sexo </legend>
+
+<p>
+<input type="radio" name="sexo" id="cmasc"> <label for="sexo" checked > Masculino</label>
+
+</p>
+<input type="radio" name="sexo" id="cfem" ><label for="sexo" > Feminino</label>
+</p>
+
+<p>
+<input type="radio" name="sexo" id="coutro"><label for="sexo"> Outros</label>
+</p>
+
+
+</fieldset>
+<fieldset>
+<p>
+<label for=""> Data de nascimento</label>
+<input type="date" name="data" id="cdata">
+</fieldset>
+</p>
+
+<fieldset>
+<legend> Endereço do usuário</legend>
+<p>
+    <label for="logradouro"></label>
+    <input type="text" name="rua" id="crua" size="50" maxlength="50" placeholder="Rua, Av, Trav...">
+</p>
+
+<p>
+<label for=""> Número:</label>
+<input type="number" name="num" id="cnum" size="5" min="0" max="9999" step="1" value="1" >
+<fieldset>
+</p>
+<p>
+<label for=""> Estado: </label>
+<select name="estado" id="cestado">
+    <option value="Selecione um estado"> Selecione um estado</option>
+    <option value="AC"> Acre</option>
+    <option value="AL"> Alagoas </option>
+    <option value="AP"> Ampá</option>
+    <option value="AM>"> Amazonas</option>
+    <option value="BA" > Bahia</option>
+    <option value="CE"> Ceará</option>
+    <option value="DF"> Distrito Federal</option>
+    <option value="ES"> Espírito Santo</option>
+    <option value="GO"> Goiás</option>
+    <option value="MA"> Maranhão</option>
+    <option value="MT"> Mato Grosso</option>
+    <option value="MS"> Mato Grosso do Sul </option>
+    <option value="MG"> Minas Gerais</option>
+    <option value="PA"> Pará</option>
+    <option value="PB"> Paraíba</option>
+    <option value="PR"> Paraná</option>
+    <option value="PE"> Pernambuco</option>
+    <option value="PI"> Piauí</option>
+    <option value="RJ"> Rio de Janeiro</option>
+    <option value="RN"> Rio Grande do Norte</option>
+    <option value="RS"> Rio Grande do Sul</option>
+    <option value="RO"> Rondônia</option>
+    <option value="RR"> Roraíma</option>
+    <option value="SC"> Santa Catarina</option>
+    <option value="SP"> São Paulo</option>
+    <option value="SE"> Sergipe</option>
+    <option value="TO"> Torcantis</option>
+    </select>
+</p>
+<p>
+<label> Cidade:</label>
+<input type="text" id="ccidade" size="20" maxlength="20" placeholder="Digite a cidade que mora.">
+</p>
+</fieldset>
+
+<fieldset>
+<legend> Mensagem do usuário</legend>
+<p>
+    <label for=""> Mensagem</label>
+</p>
+
+<p>
+<textarea name="msg" id="cmsg" cols="50" rows="10"
+placeholder="Digite aqui sua mensagem" maxlength="1000">
+</textarea>
+</p>
+</fieldset>
+
+<input type="button" value="Enviar" class="btn" name="Enviar">
+<input type="reset" value="Limpar" class="btn" name="Limpar">
+
+</form>
+    </main>
+
+   
+
+   
+
+    <footer id="rodpe">
+        Portfólio – 2026
+        Designer Kamilla Vitória Alves Queiroz
+        <br>
+        
+        <a href="https://www.instagram.com/">
+        <img src="imagens/insta.png" title=" instagram" width="30px"></a>
+
+        
+        <a href="https://br.linkedin.com/?mcid=6821526239111716925&src=go-pa&trk=sem-ga_campid.12619604099_asid.149519181115_crid.725790844702_kw.linkedin_d.c_tid.kwd-148086543_n.g_mt.e_geo.1001773&cid=&gclsrc=aw.ds&gad_source=1&gad_campaignid=12619604099&gbraid=0AAAAABhL5JMOQpp33AgSksZ0gbJFZ2Rdl&gclid=EAIaIQobChMIiOeJy4TVlAMVY1lIAB38IDStEAAYASAAEgLA0_D_BwE"> 
+        <img src="imagens/lin.png" title="linkedin" width="30px"></a>
+
+        
+        <a href="https://www.youtube.com/">
+        <img src="imagens/you.png" title="youtube" width="30px"></a>
+
+        
+        <a href="https://www.facebook.com/?locale=pt_BR">
+        <img src="imagens/face.png" title="fecebook" width="30px"></a>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
